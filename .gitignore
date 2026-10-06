@@ -120,6 +120,9 @@ dist
 # Firebase cache directory
 .firebase/
 
+# Windows reserved-name artifact created in the repository root
+/NUL
+
 # TernJS port file
 .tern-port
 
